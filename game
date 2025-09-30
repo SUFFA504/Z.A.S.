@@ -1,0 +1,6 @@
+zas-game/
+ ├─ server.js        # Node.js authoritative server
+ ├─ index.html       # Client game (Three.js)
+ ├─ package.json     # Node config
+ ├─ .gitignore
+ └─ README.md        # Instructions
